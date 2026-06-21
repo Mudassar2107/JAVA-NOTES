@@ -1,0 +1,5 @@
+Be yourself; everyone else is already taken.
+I'm selfish, impatient and a little insecure. 
+I make mistakes, I am out of control and at times hard to handle. 
+Java BufferedReader class is used to read the text from a character-based input stream.
+BufferedReader(Reader rd)

@@ -1,0 +1,12 @@
+import java.io.*;
+public class BR1
+{
+	public static void main(String[] args) throws IOException
+	{
+		BufferedReader br = new BufferedReader(new FileReader("file.txt"));
+		String s;
+		while ((s=br.readLine())!=null)
+		System.out.println(s);
+		br.close();
+	}
+}
